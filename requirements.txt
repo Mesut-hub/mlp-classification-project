@@ -1,0 +1,44 @@
+# Core Data Science
+numpy==1.26.4
+pandas==2.2.2
+scikit-learn==1.5.0
+imbalanced-learn==0.12.3
+scipy==1.13.1
+
+# Visualization
+matplotlib==3.8.4
+seaborn==0.13.2
+plotly==5.21.0
+
+# Neural Networks
+tensorflow==2.16.1  # or pytorch if preferred
+
+# XAI
+shap==0.45.1
+lime==0.2.0.1
+
+# Hyperparameter Optimization
+optuna==3.6.1
+
+# Jupyter
+jupyter==1.0.0
+ipykernel==6.29.3
+ipywidgets==8.1.2
+notebook==7.1.2
+
+# Utilities
+tqdm==4.66.4
+joblib==1.3.2
+
+# VS Code specific
+jupyter-client==8.6.1
+jupyter-core==5.7.2
+jupyterlab-pygments==0.3.0
+
+# Report Generation
+python-docx==1.1.0
+openpyxl==3.1.2
+
+# Utilities
+pyyaml==6.0.1
+colorama==0.4.6

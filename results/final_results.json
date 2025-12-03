@@ -1,0 +1,461 @@
+{
+    "project_info": {
+        "project_name": "MLP Classification with XAI Analysis",
+        "dataset": "Breast Cancer Wisconsin",
+        "completion_date": "2025-12-03 22:51:51",
+        "python_version": "3.12.10"
+    },
+    "dataset_info": {
+        "samples": 569,
+        "features": 30,
+        "classes": 2,
+        "class_names": [
+            "malignant",
+            "benign"
+        ]
+    },
+    "best_model_info": {
+        "name": "Model 1 - Simple",
+        "validation_metrics": {
+            "accuracy": 0.9649122807017544,
+            "precision": 0.966759002770083,
+            "recall": 0.9649122807017544,
+            "f1": 0.9645092460881936,
+            "roc_auc": 0.9933862433862434
+        },
+        "test_metrics": {
+            "accuracy": 0.9473684210526315,
+            "precision": 0.9484620642515378,
+            "recall": 0.9473684210526315,
+            "f1": 0.9476097712345061,
+            "roc_auc": 0.9904100529100529
+        },
+        "architecture": "(16,)",
+        "activation": "relu",
+        "learning_rate": 0.001
+    },
+    "optuna_model_info": {
+        "best_params": {
+            "activation": "relu",
+            "solver": "adam",
+            "alpha": 0.000540178934029867,
+            "learning_rate_init": 0.007786172066564227,
+            "batch_size": 16,
+            "hidden_layer_sizes": [
+                154,
+                76,
+                97
+            ],
+            "max_iter": 1000,
+            "random_state": 42,
+            "early_stopping": true,
+            "validation_fraction": 0.1
+        },
+        "validation_metrics": {
+            "accuracy": 0.9824561403508771,
+            "precision": 0.9829302987197724,
+            "recall": 0.9824561403508771,
+            "f1": 0.9823623542652152,
+            "roc_auc": 0.992063492063492
+        },
+        "architecture": "(154, 76, 97)",
+        "activation": "relu",
+        "learning_rate": 0.007786172066564227
+    },
+    "model_comparison": [
+        {
+            "Feature": "worst concave points",
+            "Original_Model": 0.04554632482778361,
+            "Optuna_Model": 0.02423181726811032
+        },
+        {
+            "Feature": "worst perimeter",
+            "Original_Model": 0.043932761234832876,
+            "Optuna_Model": 0.03584319527068602
+        },
+        {
+            "Feature": "mean concave points",
+            "Original_Model": 0.03982089280616987,
+            "Optuna_Model": 0.03818826880762271
+        },
+        {
+            "Feature": "mean fractal dimension",
+            "Original_Model": 0.03268425650865592,
+            "Optuna_Model": 0.017100753890981618
+        },
+        {
+            "Feature": "radius error",
+            "Original_Model": 0.03208187190949132,
+            "Optuna_Model": 0.03189341318830504
+        },
+        {
+            "Feature": "mean texture",
+            "Original_Model": 0.03189612357274801,
+            "Optuna_Model": 0.03290686610385688
+        },
+        {
+            "Feature": "worst smoothness",
+            "Original_Model": 0.030830345037755835,
+            "Optuna_Model": 0.03049272504407076
+        },
+        {
+            "Feature": "mean smoothness",
+            "Original_Model": 0.03068630262202109,
+            "Optuna_Model": 0.013778467848755992
+        },
+        {
+            "Feature": "mean perimeter",
+            "Original_Model": 0.028882439922529448,
+            "Optuna_Model": 0.017289136662437667
+        },
+        {
+            "Feature": "worst texture",
+            "Original_Model": 0.027007526936697585,
+            "Optuna_Model": 0.03051362414635984
+        },
+        {
+            "Feature": "perimeter error",
+            "Original_Model": 0.026321204808713774,
+            "Optuna_Model": 0.024126778758847653
+        },
+        {
+            "Feature": "worst concavity",
+            "Original_Model": 0.024582751388285532,
+            "Optuna_Model": 0.02232510168360637
+        },
+        {
+            "Feature": "mean radius",
+            "Original_Model": 0.023857140386623787,
+            "Optuna_Model": 0.027108400511268574
+        },
+        {
+            "Feature": "worst area",
+            "Original_Model": 0.02375726344003891,
+            "Optuna_Model": 0.02714094405785157
+        },
+        {
+            "Feature": "worst fractal dimension",
+            "Original_Model": 0.02371881714536387,
+            "Optuna_Model": 0.014486922825592673
+        },
+        {
+            "Feature": "smoothness error",
+            "Original_Model": 0.023089069016234802,
+            "Optuna_Model": 0.01904650828818609
+        },
+        {
+            "Feature": "worst radius",
+            "Original_Model": 0.022169504668595796,
+            "Optuna_Model": 0.034184406406862065
+        },
+        {
+            "Feature": "worst symmetry",
+            "Original_Model": 0.022155141156069806,
+            "Optuna_Model": 0.03088707825164383
+        },
+        {
+            "Feature": "concave points error",
+            "Original_Model": 0.021699156131465377,
+            "Optuna_Model": 0.01269549213547984
+        },
+        {
+            "Feature": "mean symmetry",
+            "Original_Model": 0.020386762517402266,
+            "Optuna_Model": 0.02095403760369008
+        },
+        {
+            "Feature": "mean concavity",
+            "Original_Model": 0.01981361071960576,
+            "Optuna_Model": 0.025478714420242986
+        },
+        {
+            "Feature": "compactness error",
+            "Original_Model": 0.018880516781789702,
+            "Optuna_Model": 0.015454796181349399
+        },
+        {
+            "Feature": "area error",
+            "Original_Model": 0.018582833002870485,
+            "Optuna_Model": 0.03286677986473096
+        },
+        {
+            "Feature": "concavity error",
+            "Original_Model": 0.018358475908955035,
+            "Optuna_Model": 0.012695945106693364
+        },
+        {
+            "Feature": "fractal dimension error",
+            "Original_Model": 0.0179706784056928,
+            "Optuna_Model": 0.020272306648820605
+        },
+        {
+            "Feature": "symmetry error",
+            "Original_Model": 0.016089921889525474,
+            "Optuna_Model": 0.016195397176049266
+        },
+        {
+            "Feature": "mean compactness",
+            "Original_Model": 0.015829884203333384,
+            "Optuna_Model": 0.019006975711546914
+        },
+        {
+            "Feature": "texture error",
+            "Original_Model": 0.014966874095762467,
+            "Optuna_Model": 0.007773188808713289
+        },
+        {
+            "Feature": "worst compactness",
+            "Original_Model": 0.011867499947784459,
+            "Optuna_Model": 0.015349512476493923
+        },
+        {
+            "Feature": "mean area",
+            "Original_Model": 0.01102295952649966,
+            "Optuna_Model": 0.01876169553447879
+        }
+    ],
+    "feature_importance_original": [
+        {
+            "Feature": "worst concave points",
+            "SHAP_Importance": 0.04554632482778361
+        },
+        {
+            "Feature": "worst perimeter",
+            "SHAP_Importance": 0.043932761234832876
+        },
+        {
+            "Feature": "mean concave points",
+            "SHAP_Importance": 0.03982089280616987
+        },
+        {
+            "Feature": "mean fractal dimension",
+            "SHAP_Importance": 0.03268425650865592
+        },
+        {
+            "Feature": "radius error",
+            "SHAP_Importance": 0.03208187190949132
+        },
+        {
+            "Feature": "mean texture",
+            "SHAP_Importance": 0.03189612357274801
+        },
+        {
+            "Feature": "worst smoothness",
+            "SHAP_Importance": 0.030830345037755835
+        },
+        {
+            "Feature": "mean smoothness",
+            "SHAP_Importance": 0.03068630262202109
+        },
+        {
+            "Feature": "mean perimeter",
+            "SHAP_Importance": 0.028882439922529448
+        },
+        {
+            "Feature": "worst texture",
+            "SHAP_Importance": 0.027007526936697585
+        },
+        {
+            "Feature": "perimeter error",
+            "SHAP_Importance": 0.026321204808713774
+        },
+        {
+            "Feature": "worst concavity",
+            "SHAP_Importance": 0.024582751388285532
+        },
+        {
+            "Feature": "mean radius",
+            "SHAP_Importance": 0.023857140386623787
+        },
+        {
+            "Feature": "worst area",
+            "SHAP_Importance": 0.02375726344003891
+        },
+        {
+            "Feature": "worst fractal dimension",
+            "SHAP_Importance": 0.02371881714536387
+        },
+        {
+            "Feature": "smoothness error",
+            "SHAP_Importance": 0.023089069016234802
+        },
+        {
+            "Feature": "worst radius",
+            "SHAP_Importance": 0.022169504668595796
+        },
+        {
+            "Feature": "worst symmetry",
+            "SHAP_Importance": 0.022155141156069806
+        },
+        {
+            "Feature": "concave points error",
+            "SHAP_Importance": 0.021699156131465377
+        },
+        {
+            "Feature": "mean symmetry",
+            "SHAP_Importance": 0.020386762517402266
+        },
+        {
+            "Feature": "mean concavity",
+            "SHAP_Importance": 0.01981361071960576
+        },
+        {
+            "Feature": "compactness error",
+            "SHAP_Importance": 0.018880516781789702
+        },
+        {
+            "Feature": "area error",
+            "SHAP_Importance": 0.018582833002870485
+        },
+        {
+            "Feature": "concavity error",
+            "SHAP_Importance": 0.018358475908955035
+        },
+        {
+            "Feature": "fractal dimension error",
+            "SHAP_Importance": 0.0179706784056928
+        },
+        {
+            "Feature": "symmetry error",
+            "SHAP_Importance": 0.016089921889525474
+        },
+        {
+            "Feature": "mean compactness",
+            "SHAP_Importance": 0.015829884203333384
+        },
+        {
+            "Feature": "texture error",
+            "SHAP_Importance": 0.014966874095762467
+        },
+        {
+            "Feature": "worst compactness",
+            "SHAP_Importance": 0.011867499947784459
+        },
+        {
+            "Feature": "mean area",
+            "SHAP_Importance": 0.01102295952649966
+        }
+    ],
+    "feature_importance_optuna": [
+        {
+            "Feature": "mean concave points",
+            "SHAP_Importance": 0.03818826880762271
+        },
+        {
+            "Feature": "worst perimeter",
+            "SHAP_Importance": 0.03584319527068602
+        },
+        {
+            "Feature": "worst radius",
+            "SHAP_Importance": 0.034184406406862065
+        },
+        {
+            "Feature": "mean texture",
+            "SHAP_Importance": 0.03290686610385688
+        },
+        {
+            "Feature": "area error",
+            "SHAP_Importance": 0.03286677986473096
+        },
+        {
+            "Feature": "radius error",
+            "SHAP_Importance": 0.03189341318830504
+        },
+        {
+            "Feature": "worst symmetry",
+            "SHAP_Importance": 0.03088707825164383
+        },
+        {
+            "Feature": "worst texture",
+            "SHAP_Importance": 0.03051362414635984
+        },
+        {
+            "Feature": "worst smoothness",
+            "SHAP_Importance": 0.03049272504407076
+        },
+        {
+            "Feature": "worst area",
+            "SHAP_Importance": 0.02714094405785157
+        },
+        {
+            "Feature": "mean radius",
+            "SHAP_Importance": 0.027108400511268574
+        },
+        {
+            "Feature": "mean concavity",
+            "SHAP_Importance": 0.025478714420242986
+        },
+        {
+            "Feature": "worst concave points",
+            "SHAP_Importance": 0.02423181726811032
+        },
+        {
+            "Feature": "perimeter error",
+            "SHAP_Importance": 0.024126778758847653
+        },
+        {
+            "Feature": "worst concavity",
+            "SHAP_Importance": 0.02232510168360637
+        },
+        {
+            "Feature": "mean symmetry",
+            "SHAP_Importance": 0.02095403760369008
+        },
+        {
+            "Feature": "fractal dimension error",
+            "SHAP_Importance": 0.020272306648820605
+        },
+        {
+            "Feature": "smoothness error",
+            "SHAP_Importance": 0.01904650828818609
+        },
+        {
+            "Feature": "mean compactness",
+            "SHAP_Importance": 0.019006975711546914
+        },
+        {
+            "Feature": "mean area",
+            "SHAP_Importance": 0.01876169553447879
+        },
+        {
+            "Feature": "mean perimeter",
+            "SHAP_Importance": 0.017289136662437667
+        },
+        {
+            "Feature": "mean fractal dimension",
+            "SHAP_Importance": 0.017100753890981618
+        },
+        {
+            "Feature": "symmetry error",
+            "SHAP_Importance": 0.016195397176049266
+        },
+        {
+            "Feature": "compactness error",
+            "SHAP_Importance": 0.015454796181349399
+        },
+        {
+            "Feature": "worst compactness",
+            "SHAP_Importance": 0.015349512476493923
+        },
+        {
+            "Feature": "worst fractal dimension",
+            "SHAP_Importance": 0.014486922825592673
+        },
+        {
+            "Feature": "mean smoothness",
+            "SHAP_Importance": 0.013778467848755992
+        },
+        {
+            "Feature": "concavity error",
+            "SHAP_Importance": 0.012695945106693364
+        },
+        {
+            "Feature": "concave points error",
+            "SHAP_Importance": 0.01269549213547984
+        },
+        {
+            "Feature": "texture error",
+            "SHAP_Importance": 0.007773188808713289
+        }
+    ]
+}

@@ -1,0 +1,43 @@
+
+================================================================================
+MLP CLASSIFICATION PROJECT - FINAL REPORT
+================================================================================
+Project: Artificial Neural Networks Midterm Exam
+Dataset: Breast Cancer Wisconsin
+Date: 2025-12-03 22:51:51
+
+SUMMARY OF RESULTS:
+================================================================================
+
+1. DATASET INFORMATION:
+   - Total Samples: 569
+   - Features: 30
+   - Classes: 2 (malignant, benign)
+
+2. BEST MODEL PERFORMANCE:
+   - Model Name: Model 1 - Simple
+   - Architecture: (16,)
+   - Test Accuracy: 0.9474
+   - Test F1-Score: 0.9476
+   - Test ROC-AUC: 0.9904100529100529
+
+3. OPTUNA OPTIMIZED MODEL:
+   - Best Architecture: (154, 76, 97)
+   - Validation Accuracy: 0.9825
+   - Validation F1-Score: 0.9824
+
+4. KEY FINDINGS:
+   - Top 5 Important Features: worst concave points, worst perimeter, mean concave points, mean fractal dimension, radius error
+
+5. MODEL COMPARISON:
+   - Model comparison data available but column names could not be determined
+
+6. RECOMMENDATIONS:
+   1. For clinical use: Use Model 1 - Simple with threshold adjustment for desired specificity/sensitivity
+   2. For research: Focus on features identified by SHAP analysis
+   3. Future work: Experiment with ensemble methods and deeper architectures
+   4. Deployment: Consider model interpretability and computational requirements
+
+================================================================================
+PROJECT COMPLETED SUCCESSFULLY
+================================================================================

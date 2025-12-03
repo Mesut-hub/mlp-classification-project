@@ -1,0 +1,30 @@
+{
+    "analysis_date": "2025-12-03 22:51:51",
+    "dataset": "Breast Cancer Wisconsin",
+    "original_model_top_features": [
+        "worst concave points",
+        "worst perimeter",
+        "mean concave points",
+        "mean fractal dimension",
+        "radius error",
+        "mean texture",
+        "worst smoothness",
+        "mean smoothness",
+        "mean perimeter",
+        "worst texture"
+    ],
+    "optuna_model_top_features": [
+        "mean concave points",
+        "worst perimeter",
+        "worst radius",
+        "mean texture",
+        "area error",
+        "radius error",
+        "worst symmetry",
+        "worst texture",
+        "worst smoothness",
+        "worst area"
+    ],
+    "models_compared": true,
+    "correlation_coefficient": 0.49543937708565067
+}
